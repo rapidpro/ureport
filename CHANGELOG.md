@@ -1,3 +1,6 @@
+## v2.0.7 (2026-12-13)
+ * Update Django to 6.1.4 and rapidpro-dash to 1.23.3
+
 ## v2.0.6 (2026-11-24)
  * Restore the Uzbekistan site
 
