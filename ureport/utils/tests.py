@@ -5,10 +5,10 @@ import os
 import tempfile
 import zoneinfo
 from datetime import datetime, timezone as tzone
+from unittest import mock
+from unittest.mock import patch
 
-import mock
 import valkey
-from mock import patch
 from temba_client.v2 import Flow
 
 from django.conf import settings

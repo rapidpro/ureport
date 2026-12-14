@@ -3,8 +3,8 @@
 import importlib
 from datetime import datetime, timedelta, timezone as tzone
 from io import StringIO
+from unittest.mock import ANY, patch
 
-from mock import ANY, patch
 from temba_client.v2.types import Flow as TembaFlow
 
 from django.apps import apps

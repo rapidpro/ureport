@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 
+from unittest.mock import ANY, Mock, call, patch
+
 from django_valkey import get_valkey_connection
-from mock import ANY, Mock, call, patch
 
 from django.core.cache import cache
 from django.db import connection

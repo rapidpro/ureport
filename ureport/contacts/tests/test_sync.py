@@ -2,9 +2,9 @@
 
 import json
 from datetime import timedelta
+from unittest.mock import ANY, patch
 
 from django_valkey import get_valkey_connection
-from mock import ANY, patch
 
 from django.core.cache import cache
 from django.utils import timezone

@@ -6,9 +6,9 @@ import uuid
 import zoneinfo
 from datetime import timedelta
 from types import SimpleNamespace
+from unittest.mock import Mock, patch
 
 from gunicorn.config import Config
-from mock import Mock, patch
 from temba_client.v2 import TembaClient
 from temba_client.v2.types import (
     Contact as TembaContact,
