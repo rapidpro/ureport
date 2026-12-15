@@ -63,8 +63,9 @@ urlpatterns = [
     re_path(r"^jsi18n/$", JavaScriptCatalog.as_view(), name="javascript-catalog"),
 ]
 
-if settings.DEBUG and apps.is_installed("debug_toolbar"):
-    urlpatterns.append(re_path(r"^__debug__/", include("debug_toolbar.urls")))
+if settings.DEBUG:
+    if apps.is_installed("debug_toolbar"):
+        urlpatterns.append(re_path(r"^__debug__/", include("debug_toolbar.urls")))
 
     urlpatterns = [
         re_path(r"^media/(?P<path>.*)$", static.serve, {"document_root": settings.MEDIA_ROOT, "show_indexes": True}),
