@@ -4,8 +4,8 @@ import zoneinfo
 from collections import OrderedDict
 from datetime import datetime
 from random import randint
+from unittest.mock import patch
 
-from mock import patch
 from rest_framework import status
 from rest_framework.test import APITestCase
 

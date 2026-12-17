@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 
-from mock import patch
+from unittest.mock import patch
+
 from temba_client.v2.types import Contact as TembaContact, ObjectRef
 
 from django.core.cache import cache
