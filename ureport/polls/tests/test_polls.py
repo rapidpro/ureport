@@ -3,9 +3,9 @@
 import uuid
 import zoneinfo
 from datetime import datetime, timedelta, timezone as tzone
+from unittest.mock import Mock, patch
 
 from django_valkey import get_valkey_connection
-from mock import Mock, patch
 
 from django.conf import settings
 from django.contrib.auth import get_user_model

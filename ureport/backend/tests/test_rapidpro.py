@@ -5,9 +5,9 @@ import io
 import json
 import logging
 from datetime import timedelta
+from unittest.mock import PropertyMock, patch
 
 import requests
-from mock import PropertyMock, patch
 from temba_client.exceptions import TembaRateExceededError
 from temba_client.v2.types import (
     Archive as TembaArchive,

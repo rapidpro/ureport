@@ -2,9 +2,9 @@
 
 import importlib
 from datetime import timedelta
+from unittest.mock import patch
 
 from django_valkey import get_valkey_connection
-from mock import patch
 
 from django.conf import settings
 from django.db import connection

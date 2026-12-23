@@ -1,8 +1,7 @@
 # -*- coding: utf-8 -*-
 
 import json
-
-from mock import Mock, patch
+from unittest.mock import Mock, patch
 
 from django.urls import reverse
 

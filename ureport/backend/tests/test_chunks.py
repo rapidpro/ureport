@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 
 import json
+from unittest.mock import patch
 
-from mock import patch
 from temba_client.exceptions import TembaRateExceededError
 from temba_client.v2.types import Archive as TembaArchive, Contact as TembaContact, ObjectRef, Run as TembaRun
 

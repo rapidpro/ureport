@@ -3,9 +3,8 @@
 import json
 import zoneinfo
 from datetime import timedelta
+from unittest import mock
 from urllib.parse import quote
-
-import mock
 
 from django.core.cache import cache
 from django.test import override_settings
