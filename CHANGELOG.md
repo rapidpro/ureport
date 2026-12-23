@@ -1,3 +1,8 @@
+## v2.0.8 (2026-12-23)
+ * Remove dead dependencies and update outdated ones, including sqlparse 0.6.1, and allow psycopg 3.3 and dj-database-url 3.2
+ * Limit the permissions of workflow tokens
+ * Only add debug toolbar urls when the app is installed, while still serving media and static files in debug without it
+
 ## v2.0.7 (2026-12-13)
  * Update Django to 6.1.4 and rapidpro-dash to 1.23.3
 

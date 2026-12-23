@@ -1,6 +1,6 @@
 [project]
 name = "ureport"
-version = "2.0.7"
+version = "2.0.8"
 description = "U-Report dashboard built on data collected by RapidPro"
 authors = [
     {"name" = "Nyaruka", "email" = "code@nyaruka.com"}
